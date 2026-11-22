@@ -24,6 +24,22 @@
     4
   ],
   [
+    "openai",
+    3
+  ],
+  [
+    "live",
+    3
+  ],
+  [
+    "voice",
+    3
+  ],
+  [
+    "idle",
+    3
+  ],
+  [
     "bughunter",
     3
   ],
@@ -36,6 +52,22 @@
     3
   ],
   [
+    "ships",
+    2
+  ],
+  [
+    "agents",
+    2
+  ],
+  [
+    "cuts",
+    2
+  ],
+  [
+    "cost",
+    2
+  ],
+  [
     "elementalsouls",
     2
   ],
@@ -45,38 +77,6 @@
   ],
   [
     "bundle",
-    2
-  ],
-  [
-    "hunting",
-    2
-  ],
-  [
-    "external",
-    2
-  ],
-  [
-    "team",
-    2
-  ],
-  [
-    "work",
-    2
-  ],
-  [
-    "skills",
-    2
-  ],
-  [
-    "slash",
-    2
-  ],
-  [
-    "commands",
-    2
-  ],
-  [
-    "disclosed",
     2
   ]
 ]
