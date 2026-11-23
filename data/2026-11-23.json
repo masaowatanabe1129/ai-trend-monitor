@@ -1,0 +1,162 @@
+[
+  {
+    "title": "Adding One More Agent: How AI Team Size and Formation Shape Productivity and Diversity in Human-AI Brainstorming Teams",
+    "link": "https://arxiv.org/abs/2611.26663",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "タイトルは「エージェントを1人追加する：AIチームのサイズと構成が人間-AIブレインストーミングチームの生産性と多様性に与える影響」と訳せます。要約すると、AIのチーム構成や人数が、人間とAIが共同で行うブレインストーミングの効果に及ぼす影響を探討しています。"
+    }
+  },
+  {
+    "title": "Coherence by Construction: Synthesizing CTI Knowledge Graphs and the Formal Limits of Coherence Validation",
+    "link": "https://arxiv.org/abs/2611.26717",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「Coherence by Construction」は、CTI（Cyber Threat Intelligence）知識グラフの合成手法と、整合性検証の形式的限界について論じる内容です。整合性を構築する新しいアプローチが提案されています。"
+    }
+  },
+  {
+    "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
+    "link": "https://arxiv.org/abs/2611.26722",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "TOUMAIIというツール呼び出しのための4.5百万組データセットと、それに基づくソースに依存しない生成器が発表されました。これは、AI開発におけるツールの使用状況を改善するためのリソースです。"
+    }
+  },
+  {
+    "title": "ChatAtom: A Multi-Agent LLM System for Molecular Dynamics Simulation and Visualization",
+    "link": "https://arxiv.org/abs/2611.26782",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "ChatAtomは、分子動力学シミュレーションと可視化のためのマルチエージェント大規模言語モデル（LLM）システムです。このシステムにより、複雑な分子挙動の解析と視覚化が可能になります。"
+    }
+  },
+  {
+    "title": "Beyond Final Answers: Interpretable Tumor Immune Microenvironment Reasoning from H&E and mIF",
+    "link": "https://arxiv.org/abs/2611.26794",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「最終的な回答を超えて：H&EおよびmIFからの解釈可能な腫瘍免疫微小環境の推論」というタイトルのニュースは、腫瘍の免疫環境の理解を深めるために、ヒト組織の染色技術（H&EとmIF）を用いて、より解釈可能な理由付けを行う研究を紹介しています。"
+    }
+  },
+  {
+    "title": "Memorization and Generalization in Generative Models: A Perspective From Energy-based Modeling and Associative Memory",
+    "link": "https://arxiv.org/abs/2611.26797",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "生成モデルにおける記憶と一般化について、エネルギーベースモデルと連想記憶の観点から考察した内容です。記憶のメカニズムと一般化能力の関係が探求されています。"
+    }
+  },
+  {
+    "title": "Beyond Demographic Discrimination: Benchmarking Normative-Descriptive Calibration in LLMs",
+    "link": "https://arxiv.org/abs/2611.26870",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「人口統計的差別を超えて：大規模言語モデルにおける規範的・記述的キャリブレーションのベンチマーク」では、AIモデルの偏りを改善するための新たな指標と評価方法について論じています。これにより、モデルの公正性と信頼性が向上することを目指しています。"
+    }
+  },
+  {
+    "title": "Towards Robust Partial-Edit Deepfake Localization: An edit and Generator Conditioned Analysis",
+    "link": "https://arxiv.org/abs/2611.26903",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「堅牢な部分編集ディープフェイクローカリゼーションに向けた、編集および生成器条件付きの分析」を提案する研究です。ディープフェイクの検出精度を向上させるための新しい手法について述べています。"
+    }
+  },
+  {
+    "title": "Budget-Aware Predict-and-Verify Theorem Proving with Heterogeneous LLM Solvers",
+    "link": "https://arxiv.org/abs/2611.26906",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "予算を考慮した予測と検証による定理証明に関する研究であり、異なる種類の大規模言語モデル（LLM）を活用して効率的な解決策を提案しています。この手法は、計算リソースを効果的に利用しながら高精度を目指します。"
+    }
+  },
+  {
+    "title": "AstronautBench: Measuring Agent Self-Improvement Across Episodes Through Knowledge, Evidence, and Progress",
+    "link": "https://arxiv.org/abs/2611.26910",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「AstronautBench」は、エージェントの自己改善をエピソードを通じて知識、証拠、進展を通じて測定する手法を提案しています。これは、AIの能力向上を評価する新しい基準となることを目指しています。"
+    }
+  },
+  {
+    "title": "SkillPrivus: Uncovering PRIVacy of USe Harms in Agentic Skills",
+    "link": "https://arxiv.org/abs/2611.26747",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "SkillPrivus: エージェントスキルにおける使用のプライバシー侵害を明らかにする研究。"
+    }
+  },
+  {
+    "title": "Reinforcement Learning Unlearns Corrupted SFT Reasoning",
+    "link": "https://arxiv.org/abs/2611.26756",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "強化学習が腐敗したSFT（教師あり微調整）推論を解除することを示す研究が発表されました。この手法により、AIの学習が改善され、誤った情報や理解を修正できる可能性があります。"
+    }
+  },
+  {
+    "title": "Know Your Context Bank: Repairing Inconsistency and Measuring Generalization in Context-Aware Text-to-SQL",
+    "link": "https://arxiv.org/abs/2611.26775",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "コンテキストに基づくテキストからSQLへの変換における一貫性の修復と一般化の測定方法を探る「コンテキストバンク」の重要性について論じたニュースです。"
+    }
+  },
+  {
+    "title": "What Helps Language-Model Agents Review Violent Video? A Controlled Comparison with a Human Evidence Reference",
+    "link": "https://arxiv.org/abs/2611.26776",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "言語モデルエージェントが暴力的な動画をレビューする際に役立つ要素を、人間の証拠と比較して検証した研究についての報告です。"
+    }
+  },
+  {
+    "title": "MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution",
+    "link": "https://arxiv.org/abs/2611.26806",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "MedicalRSIは、臨床モデルを活用した共進化を通じて、医療分野における自己改善型エージェントの開発に関する研究です。これにより、医療技術の向上が期待されています。"
+    }
+  },
+  {
+    "title": "Search From the Start: Search-Native Pretraining for Language Models",
+    "link": "https://arxiv.org/abs/2611.26809",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「Search From the Start」は、言語モデルのための検索に特化した事前訓練手法について説明しています。この手法により、モデルが効率的に情報を検索し、処理する能力を向上させることが目指されています。"
+    }
+  },
+  {
+    "title": "Neural Geometry as a Learning Signal",
+    "link": "https://arxiv.org/abs/2611.26832",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「神経幾何学を学習信号として活用する」についてのニュースで、神経科学と幾何学の概念を組み合わせ、機械学習の性能向上につなげる方法が探索されています。"
+    }
+  },
+  {
+    "title": "Rethinking Full-Weight LoRA with Domain and Task Adapter Scaling for Question Answering over Portuguese Well Drilling Reports",
+    "link": "https://arxiv.org/abs/2611.26833",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "ポルトガルの掘削報告書における質問応答のために、フルウェイトLoRAを再考し、ドメインとタスクのアダプターのスケーリングを提案する研究。"
+    }
+  },
+  {
+    "title": "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models",
+    "link": "https://arxiv.org/abs/2611.26835",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "言語モデルの前向き層における、拡張しないゲート付き連分数アーキテクチャについての研究です。このアプローチにより、効率的な計算とモデル性能の向上が図られています。"
+    }
+  },
+  {
+    "title": "Cross-Linguistic Distinctive-Feature Constraints on Segmental Triphones: Evidence for Contrastive Dispersion",
+    "link": "https://arxiv.org/abs/2611.26837",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "タイトルは、「セグメンタルトリフォンに対する言語間の特徴制約：対照的分散の証拠」についてです。この研究では、異なる言語でのセグメンタルトリフォン（音の組み合わせ）における特徴の違いが、言語ごとの音の対比の分散に影響を与えることを示しています。"
+    }
+  }
+]
