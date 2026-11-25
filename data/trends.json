@@ -1,27 +1,15 @@
 [
   [
     "claude",
-    10
+    6
   ],
   [
     "cursor",
     6
   ],
   [
-    "github",
-    5
-  ],
-  [
-    "review",
-    5
-  ],
-  [
     "plugin",
     5
-  ],
-  [
-    "code",
-    4
   ],
   [
     "skill",
@@ -36,22 +24,6 @@
     4
   ],
   [
-    "anthropic",
-    3
-  ],
-  [
-    "ship",
-    3
-  ],
-  [
-    "pull",
-    3
-  ],
-  [
-    "team",
-    3
-  ],
-  [
     "bughunter",
     3
   ],
@@ -64,19 +36,47 @@
     3
   ],
   [
-    "launches",
+    "elementalsouls",
     2
   ],
   [
-    "request",
+    "code",
     2
   ],
   [
-    "fixes",
+    "bundle",
     2
   ],
   [
-    "enterprise",
+    "hunting",
+    2
+  ],
+  [
+    "external",
+    2
+  ],
+  [
+    "team",
+    2
+  ],
+  [
+    "work",
+    2
+  ],
+  [
+    "skills",
+    2
+  ],
+  [
+    "slash",
+    2
+  ],
+  [
+    "commands",
+    2
+  ],
+  [
+    "disclosed",
     2
   ]
 ]
