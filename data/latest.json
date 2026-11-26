@@ -1,26 +1,162 @@
 [
   {
-    "title": "elementalsouls/Claude-BugHunter",
-    "link": "https://github.com/elementalsouls/Claude-BugHunter",
+    "title": "Irreducible Governance Structure for Autonomous Agent Systems: Fair Allocation, Strategy-Proofness, and Multi-Scale Composition",
+    "link": "https://arxiv.org/abs/2611.31284",
     "analysis": {
       "error": "json_parse",
-      "raw": "「elementalsouls/Claude-BugHunter」は、AIシステムClaudeに関するバグ修正や改善に焦点を当てたプロジェクトです。このプロジェクトでは、Claudeのパフォーマンス向上を目指し、既存の問題点を特定し解決することが目的とされています。"
+      "raw": "自律エージェントシステムのための不可減ガバナンス構造について、フェアな資源配分や戦略的無効性、マルチスケールの構成要素に焦点を当てた研究が紹介されています。"
     }
   },
   {
-    "title": "cursor/plugins",
-    "link": "https://github.com/cursor/plugins",
+    "title": "MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake",
+    "link": "https://arxiv.org/abs/2611.31301",
     "analysis": {
       "error": "json_parse",
-      "raw": "タイトル「cursor/plugins」は、Cursorというソフトウェアのプラグイン機能に関する情報を示しています。これにより、ユーザーはCursorの機能を拡張し、より柔軟に使えるようになります。"
+      "raw": "MOZAICは、音声と映像のディープフェイクを識別するためのベンチマークです。ディープフェイクの真偽を判断するための新しい基準を提供します。"
     }
   },
   {
-    "title": "cathrynlavery/diagram-design",
-    "link": "https://github.com/cathrynlavery/diagram-design",
+    "title": "Conservative Overlap Fuzzy Rough Sets for Incomplete Data",
+    "link": "https://arxiv.org/abs/2611.31329",
     "analysis": {
       "error": "json_parse",
-      "raw": "「cathrynlavery/diagram-design」は、デザインにおける図表作成に関する内容を扱っています。このリポジトリでは、図表の設計方法やベストプラクティスについての情報が提供されています。"
+      "raw": "不完全なデータに対処するための保守的な重複ファジィ粗集合についての研究です。この手法は、データの不完全さを考慮しながら、効率的な分類や分析を可能にします。"
+    }
+  },
+  {
+    "title": "Beyond Static Charts: Benchmarking Interactive Chart-to-Code Generation for MLLMs",
+    "link": "https://arxiv.org/abs/2611.31345",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "静的チャートを超えて、MLLM（大規模言語モデル）を用いたインタラクティブなチャートからコード生成のベンチマークについての研究です。インタラクティブな要素を取り入れた新しいアプローチが探求されています。"
+    }
+  },
+  {
+    "title": "What People Choose Not to Say: A Multimodal Benchmark for Fine-Grained Information Manipulation in Conversations",
+    "link": "https://arxiv.org/abs/2611.31346",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "タイトルの要約:\n「人々が言わないこと：会話における細かな情報操作のためのマルチモーダルベンチマーク」という研究について、会話の中での情報操作の細かい側面を評価する新しい基準を提案しています。"
+    }
+  },
+  {
+    "title": "Antares-Smaug: Adversarial Names, Tokens and Attack Rewrites: Sanitisers Miss Unseen Generalisations",
+    "link": "https://arxiv.org/abs/2611.31347",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "Antares-Smaugは、敵対的な名前やトークン、攻撃の書き換えに関する研究であり、サニタイザーが未発見の一般化を見逃す問題を指摘しています。"
+    }
+  },
+  {
+    "title": "ContextLure: Exploiting Benign Conversation History for Indirect Prompt Injection",
+    "link": "https://arxiv.org/abs/2611.31424",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "ContextLureは、無害な会話履歴を利用して、間接的なプロンプト注入を行う手法について述べています。この技術は、AIモデルにおける脆弱性を悪用する新しいアプローチを示唆しています。"
+    }
+  },
+  {
+    "title": "Learning What vs. Learning How: Decomposing Task and Interface Competence in Agentic Training",
+    "link": "https://arxiv.org/abs/2611.31427",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「何を学ぶか」と「どのように学ぶか：エージェントトレーニングにおけるタスクとインターフェースの能力の分解」と題したこのニュースは、エージェントのトレーニングにおいて、タスクの理解と操作スキルをどのように分解し、改善するかに焦点を当てています。"
+    }
+  },
+  {
+    "title": "Taxi: Analyzing Agents at (Real) Scale",
+    "link": "https://arxiv.org/abs/2611.31457",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "タイトル「Taxi: Analyzing Agents at (Real) Scale」は、実際の規模でエージェントの分析を行うタクシーに関する研究や実験を扱っています。この研究は、リアルなデータや状況を基にエージェントの行動やパフォーマンスを理解することを目的としています。"
+    }
+  },
+  {
+    "title": "SpatialCraft: Evolving Procedural Intelligence from Experience and Skills for Spatial Reasoning Agents",
+    "link": "https://arxiv.org/abs/2611.31475",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「SpatialCraft」は、経験とスキルから進化する手続き的知能を活用した空間推論エージェントの開発に関するニュースです。この技術は、空間的な課題に対する適応力を向上させることを目指しています。"
+    }
+  },
+  {
+    "title": "The Bundesrat corpus: A dataset of political discourse in the German Federal Council",
+    "link": "https://arxiv.org/abs/2611.33173",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「ブンデスラートコーパス：ドイツ連邦評議会における政治的言説のデータセット」と題されたこのニュースは、ドイツの連邦評議会に関する政治的な議論のデータを集めたコーパスについて紹介しています。"
+    }
+  },
+  {
+    "title": "MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory",
+    "link": "https://arxiv.org/abs/2611.33174",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "MGMemは、長期的なエージェントの記憶管理のための効率的で決定論的かつ由来を保持するフレームワークです。この技術により、エージェントは過去の情報を効果的に管理し、利用することが可能になります。"
+    }
+  },
+  {
+    "title": "Feature-Based Explainability of Transformer Scoring Models: A Fidelity-First Framework for Automated Writing Assessment",
+    "link": "https://arxiv.org/abs/2611.33175",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「トランスフォーマースコアリングモデルの特徴に基づく説明性：自動化されたライティング評価のための忠実度優先フレームワーク」という研究は、トランスフォーマーを用いた自動ライティング評価システムの透明性を高め、結果の信頼性を向上させる方法を提案しています。"
+    }
+  },
+  {
+    "title": "Psychophysics of Duration Perception in Multimodal Large Language Models",
+    "link": "https://arxiv.org/abs/2611.33176",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "大規模言語モデルにおける多モーダルな時間知覚の心理物理学についての研究です。この研究は、異なる感覚からの情報がどのように時間の認知に影響を与えるかを探求しています。"
+    }
+  },
+  {
+    "title": "Verified experience improves materials prediction with large language models",
+    "link": "https://arxiv.org/abs/2611.33195",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "検証された経験が、大規模言語モデルを用いた材料予測の精度を向上させることが示されています。これにより、材料科学の研究や開発が促進される可能性があります。"
+    }
+  },
+  {
+    "title": "Extraneous Cognitive Load in Large Language Models",
+    "link": "https://arxiv.org/abs/2611.33197",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "大規模言語モデルにおける余分な認知負荷についての研究。これにより、モデルの効率やユーザーの理解に影響を与える要因が探求されている。"
+    }
+  },
+  {
+    "title": "Focus On Facts: Stylistically Invariant and Factually Sensitive Text Embeddings",
+    "link": "https://arxiv.org/abs/2611.33250",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "タイトル「Focus On Facts: Stylistically Invariant and Factually Sensitive Text Embeddings」は、スタイルに依存せず事実に敏感なテキスト埋め込み技術に関する研究を示しています。これは、情報の正確性と信頼性を重視した新しいアプローチを提案しています。"
+    }
+  },
+  {
+    "title": "FrId\\'eo: French News Outlet Ideology Scoring via Multi-Source Evidence Fusion and Distancing-Aware Lexical Scoring",
+    "link": "https://arxiv.org/abs/2611.33266",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "FrId\\'eoは、フランスのニュースメディアに対して、複数の情報源からの証拠を統合し、距離を考慮した語彙スコアリングを用いてイデオロギー評価を行う新しい手法を提案しています。"
+    }
+  },
+  {
+    "title": "Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models",
+    "link": "https://arxiv.org/abs/2611.33307",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「翻訳における課題はあるが、自信は失われず：多言語意思決定モデルのベンチマークと調整」というタイトルは、多言語対応の意思決定モデルの精度評価や調整方法についての研究を示しています。翻訳の問題にもかかわらず、モデルの信頼性は維持されていることが強調されています。"
+    }
+  },
+  {
+    "title": "Who Attributes a Mind to Whom? Mutual Theory of Mind in Simulated User-Assistant Conversation",
+    "link": "https://arxiv.org/abs/2611.33327",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "タイトルは「誰が誰に心を帰属させるのか？シミュレーションされたユーザーとアシスタントの会話における相互的な心の理論」としています。この研究では、ユーザーとアシスタントの対話において、相手に対する心の理解がどのように形成されるかを探求しています。"
     }
   }
 ]
