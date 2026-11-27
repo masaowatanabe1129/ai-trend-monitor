@@ -1,0 +1,162 @@
+[
+  {
+    "title": "Context Scaling: A New Frontier of AI Scaling",
+    "link": "https://arxiv.org/abs/2611.33160",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「コンテキストスケーリング: AIスケーリングの新たなフロンティア」というタイトルは、AIのスケーリング手法の新しいアプローチとして、コンテキストの大きさや質を適切に調整することで、AIの性能向上が期待されることを示唆しています。これは、AI技術のさらなる発展に寄与する可能性があります。"
+    }
+  },
+  {
+    "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
+    "link": "https://arxiv.org/abs/2611.33161",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「制約を考慮したテスト時スコアリングによる大規模言語モデル（LLM）および視覚言語モデル（VLM）の候補選定」についての研究。テスト時の制約を取り入れることで、モデルの候補選定精度を向上させる手法を提案しています。"
+    }
+  },
+  {
+    "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
+    "link": "https://arxiv.org/abs/2611.33165",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "AutoformBenchは、高度な数学のための効率的な形式化ベンチマークです。このツールは、数学的概念の形式化プロセスを改善し、AIによる数学の理解を促進することを目的としています。"
+    }
+  },
+  {
+    "title": "General-Purpose Decision Models for AI Configuration Tuning",
+    "link": "https://arxiv.org/abs/2611.33190",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "AIの設定調整のための汎用的な意思決定モデルに関するニュースです。このモデルは、さまざまなAIシステムの最適化を支援し、効率的なチューニングを実現することが期待されています。"
+    }
+  },
+  {
+    "title": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
+    "link": "https://arxiv.org/abs/2611.33263",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "タイトルは、「短い推論を通じたメンタルヘルスの安全に向けた構造化された危害評価に関する、何、誰、いつ」という内容です。メンタルヘルスの安全を確保するために、危害評価を行う方法を探るものです。"
+    }
+  },
+  {
+    "title": "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data",
+    "link": "https://arxiv.org/abs/2611.33303",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「植えたものを証明する：論理的推論データにおけるショートカットなしの証明深度」というタイトルは、論理的推論の領域において、証明の過程でのショートカットを排除し、正確な証明を求める新たなアプローチを提案することに焦点を当てています。"
+    }
+  },
+  {
+    "title": "The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation",
+    "link": "https://arxiv.org/abs/2611.33304",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「ヤコビアン空間におけるプラトン的表現仮説：言語と視覚モデルは回転を除けばおおむね一致する」との研究結果を報告。この研究は、言語と視覚のモデル間の相似性を示唆している。"
+    }
+  },
+  {
+    "title": "Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands",
+    "link": "https://arxiv.org/abs/2611.33322",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "言語モデルにおけるブランド認知とカテゴリ精度に関する調査で、1,000のB2B SaaSブランドが分析されました。この audit は、モデルのパフォーマンス向上に向けた示唆を提供します。"
+    }
+  },
+  {
+    "title": "Confidence scores for gated automation of large language models",
+    "link": "https://arxiv.org/abs/2611.33394",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "大型言語モデルのゲート付き自動化における信頼性スコアについての研究が紹介されています。これにより、自動化プロセスの効率や正確性を向上させる可能性が探られています。"
+    }
+  },
+  {
+    "title": "Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows",
+    "link": "https://arxiv.org/abs/2611.33402",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「部分ルーティング：リソース効率的なエージェンシー作業フローのためのトレース調整された委任」というタイトルは、リソースを効果的に利用しながらエージェントのワークフローを最適化するための新しい方法論を提案しています。"
+    }
+  },
+  {
+    "title": "The Bundesrat corpus: A dataset of political discourse in the German Federal Council",
+    "link": "https://arxiv.org/abs/2611.33173",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「ブンデスラートコーパス：ドイツ連邦評議会における政治的議論のデータセット」というタイトルは、ドイツの連邦評議会での政治的な議論を収集したデータセットに関するものです。これは政治分析や研究に役立つリソースです。"
+    }
+  },
+  {
+    "title": "MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory",
+    "link": "https://arxiv.org/abs/2611.33174",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "MGMemは、長期間のエージェントの記憶を効率的に管理するための、確定的かつ由来を保持するフレームワークです。このフレームワークは、エージェントの記憶の持続性と効率を向上させることを目指しています。"
+    }
+  },
+  {
+    "title": "Feature-Based Explainability of Transformer Scoring Models: A Fidelity-First Framework for Automated Writing Assessment",
+    "link": "https://arxiv.org/abs/2611.33175",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "トランスフォーマー評価モデルの特徴による説明可能性に関する研究で、自動ライティング評価のための誠実さを重視したフレームワークが提案されています。このアプローチにより、評価の透明性と信頼性が向上します。"
+    }
+  },
+  {
+    "title": "Psychophysics of Duration Perception in Multimodal Large Language Models",
+    "link": "https://arxiv.org/abs/2611.33176",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "多モーダル大規模言語モデルにおける持続時間の知覚に関する心理物理学についての研究です。これにより、異なる感覚情報が時間の認識に与える影響を探ります。"
+    }
+  },
+  {
+    "title": "Verified experience improves materials prediction with large language models",
+    "link": "https://arxiv.org/abs/2611.33195",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "検証された経験が、大規模言語モデルを用いた材料予測を向上させることを示しています。このアプローチにより、より正確な材料特性の予測が可能になります。"
+    }
+  },
+  {
+    "title": "Extraneous Cognitive Load in Large Language Models",
+    "link": "https://arxiv.org/abs/2611.33197",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「大規模言語モデルにおける余分な認知負荷」というタイトルは、言語モデルがユーザーに与える不必要な認知的負担について解説しています。モデルの複雑さや操作の難しさが、効率的な情報処理を妨げることが問題視されています。"
+    }
+  },
+  {
+    "title": "Focus On Facts: Stylistically Invariant and Factually Sensitive Text Embeddings",
+    "link": "https://arxiv.org/abs/2611.33250",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「事実に基づく焦点：スタイルに依存せず、事実に敏感なテキスト埋め込み」のタイトルは、テキストデータを処理する際に、文体に影響されずに事実を重視した埋め込み技術の開発について述べています。"
+    }
+  },
+  {
+    "title": "FrId\\'eo: French News Outlet Ideology Scoring via Multi-Source Evidence Fusion and Distancing-Aware Lexical Scoring",
+    "link": "https://arxiv.org/abs/2611.33266",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "FrId\\'eoは、フランスのニュースメディアに対して、複数の情報源を融合し、距離に配慮した語彙スコアリングを用いてイデオロギーのスコアを評価する手法を提案しています。"
+    }
+  },
+  {
+    "title": "Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models",
+    "link": "https://arxiv.org/abs/2611.33307",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "翻訳の混乱はあれど、自信は失われず：多言語対応の意思決定モデルのベンチマークとキャリブレーションに関する研究。"
+    }
+  },
+  {
+    "title": "Who Attributes a Mind to Whom? Mutual Theory of Mind in Simulated User-Assistant Conversation",
+    "link": "https://arxiv.org/abs/2611.33327",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「誰が誰に心を与えるのか？シミュレートされたユーザーとアシスタントの会話における相互心の理論」というタイトルのニュースは、ユーザーとアシスタント間のコミュニケーションにおいてどのように相互に理解を深めるかを探求しています。心の理論の視点から、双方の意図や感情をどのように認識するかがテーマです。"
+    }
+  }
+]
