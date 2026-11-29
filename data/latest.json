@@ -1,10 +1,18 @@
 [
   {
+    "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+    "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "LlamaIndexが新たにOCRia-nano-1を発表しました。これは、CPU向けの810万パラメータを持つOCRモデルです。"
+    }
+  },
+  {
     "title": "elementalsouls/Claude-BugHunter",
     "link": "https://github.com/elementalsouls/Claude-BugHunter",
     "analysis": {
       "error": "json_parse",
-      "raw": "「elementalsouls/Claude-BugHunter」は、AIモデルに関するバグ修正や改善に関するプロジェクトの内容を紹介しています。このプロジェクトは、モデルの性能向上を目指しています。"
+      "raw": "「elementalsouls/Claude-BugHunter」とは、AIやプログラムにおけるバグを探し出すツールやプロジェクトに関連する内容と考えられます。具体的な機能や目的は詳細が必要ですが、バグの発見と修正を目的とした取り組みを示唆しているようです。"
     }
   },
   {
@@ -12,7 +20,7 @@
     "link": "https://github.com/cursor/plugins",
     "analysis": {
       "error": "json_parse",
-      "raw": "「cursor/plugins」というタイトルは、AIやソフトウェア開発におけるカーソル操作やプラグインの機能に関するニュースを示している可能性があります。具体的な内容は明示されていませんが、カーソルやプラグインの新機能やアップデートについて取り扱っていると考えられます。"
+      "raw": "「cursor/plugins」というタイトルは、特定のツールやソフトウェアのプラグインに関する情報を提供している可能性があります。詳細な内容は不明ですが、関連する技術や機能に焦点を当てていると思われます。"
     }
   },
   {
@@ -20,7 +28,7 @@
     "link": "https://github.com/cathrynlavery/diagram-design",
     "analysis": {
       "error": "json_parse",
-      "raw": "Cathryn Laveryによる「Diagram Design」は、視覚的に魅力的なダイアグラムをデザインするためのリソースや手法を提供しています。このプロジェクトは、情報の整理やプレゼンテーションに役立つアイデアを提案しています。"
+      "raw": "タイトル「cathrynlavery/diagram-design」は、デザインにおける図表の作成に関する情報を提供するリポジトリです。さまざまな図表デザインのアイデアや手法が紹介されています。"
     }
   }
 ]
