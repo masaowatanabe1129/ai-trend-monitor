@@ -1,0 +1,34 @@
+[
+  {
+    "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
+    "link": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "2026年のAWS代替サービス比較では、実際のコストに基づいて10の安価なクラウドサービスがランキングされています。これにより、コストパフォーマンスの良いクラウド選択肢が示されています。"
+    }
+  },
+  {
+    "title": "elementalsouls/Claude-BugHunter",
+    "link": "https://github.com/elementalsouls/Claude-BugHunter",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「elementalsouls/Claude-BugHunter」は、ClaudeというAIモデルのバグを修正するためのプロジェクトです。AIの性能向上を目指し、バグ報告や修正を行っています。"
+    }
+  },
+  {
+    "title": "cursor/plugins",
+    "link": "https://github.com/cursor/plugins",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「cursor/plugins」は、カスタマイズ可能なプラグイン機能に関する情報を提供するニュースです。このプラグインを利用することで、ユーザーはさらに便利で多機能な操作が可能になります。"
+    }
+  },
+  {
+    "title": "cathrynlavery/diagram-design",
+    "link": "https://github.com/cathrynlavery/diagram-design",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "タイトル「cathrynlavery/diagram-design」は、図表デザインに関する情報やアイデアを提供するプロジェクトを示しています。これにより、視覚的にわかりやすいデザイン制作の手法が紹介されています。"
+    }
+  }
+]

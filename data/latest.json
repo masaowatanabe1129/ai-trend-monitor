@@ -1,90 +1,10 @@
 [
   {
-    "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-    "link": "https://arxiv.org/abs/2611.35062",
+    "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
+    "link": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
     "analysis": {
       "error": "json_parse",
-      "raw": "「社会的世界モデルに向けて：出現する物語とプレイ可能なシネマティックワールド」というタイトルは、AI技術を用いた新しい物語体験やインタラクティブな映画の世界について探る内容です。新たなストーリーテリングの可能性を提示しています。"
-    }
-  },
-  {
-    "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
-    "link": "https://arxiv.org/abs/2611.35069",
-    "analysis": {
-      "error": "json_parse",
-      "raw": "15年間の休眠状態から復活させ、GPUプランナーを再活性化・拡張する取り組みについてのニュースです。"
-    }
-  },
-  {
-    "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-    "link": "https://arxiv.org/abs/2611.35150",
-    "analysis": {
-      "error": "json_parse",
-      "raw": "タイトル「Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems」の要約：\nトライデントは、動的なエージェントAIシステムを保護するための三重言語モデル（Tri-LLM）アーキテクチャを提案します。この仕組みにより、AIのセキュリティを強化することを目的としています。"
-    }
-  },
-  {
-    "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-    "link": "https://arxiv.org/abs/2611.35156",
-    "analysis": {
-      "error": "json_parse",
-      "raw": "「Qwen3-4BにおけるTreeOPSDの事前登録された再現研究」では、TreeOPSDの性能をQwen3-4Bモデルで再確認した研究が報告されています。"
-    }
-  },
-  {
-    "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-    "link": "https://arxiv.org/abs/2611.35158",
-    "analysis": {
-      "error": "json_parse",
-      "raw": "AIモデルにおけるアルファベットの列の類推推論に関する研究が紹介されています。大規模言語モデルがどのようにこれを活用できるかを探求しています。"
-    }
-  },
-  {
-    "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
-    "link": "https://arxiv.org/abs/2611.35160",
-    "analysis": {
-      "error": "json_parse",
-      "raw": "「ForecastBench-Sim」は、シミュレーションされた世界を予測するためのフレームワークです。これにより、さまざまなシナリオや条件下での予測精度を向上させることを目指しています。"
-    }
-  },
-  {
-    "title": "Silicon Formalism: Rules, Standards, and Judge AI",
-    "link": "https://arxiv.org/abs/2611.35183",
-    "analysis": {
-      "error": "json_parse",
-      "raw": "「シリコン形式主義: 規則、基準、そしてAIの判断」というタイトルは、AIの判断能力に関するルールや基準を探求する内容を示しています。シリコン技術と関連したAIの運用基準を論じることがテーマです。"
-    }
-  },
-  {
-    "title": "Judge AI: A Case-Study of Large Language Models as Judges",
-    "link": "https://arxiv.org/abs/2611.35187",
-    "analysis": {
-      "error": "json_parse",
-      "raw": "「Judge AI」は、巨大な言語モデルが裁判官として機能する可能性を探るケーススタディです。この研究は、AIの評価能力とその法的な適用に焦点を当てています。"
-    }
-  },
-  {
-    "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
-    "link": "https://arxiv.org/abs/2611.35233",
-    "analysis": {
-      "error": "json_parse",
-      "raw": "「制約付きから無制約のRTL証明へ：補助アサーションのエージェント的構築」というタイトルは、制約付きのRTL（レジスタ転送レベル）証明を無制約に拡張するための方法論を探求する内容です。このアプローチにより、補助的なアサーションを効果的に生成する手法が示されています。"
-    }
-  },
-  {
-    "title": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
-    "link": "https://arxiv.org/abs/2611.35247",
-    "analysis": {
-      "error": "json_parse",
-      "raw": "プロセス、インストゥルメント、データパスの原因を分かりやすく解説するローカル言語モデルについて、ディテクタの決定を利用するアプローチを紹介します。"
-    }
-  },
-  {
-    "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
-    "link": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/",
-    "analysis": {
-      "error": "json_parse",
-      "raw": "タイトル「Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code」では、オープンソースのバグバウンティスキルセット「Claude-BugHunter」が、Claudeのコードに特化して提供されることが紹介されています。このツールは、バグ発見や修正を支援することを目的としています。"
+      "raw": "2026年のAWS代替サービス比較では、実際のコストに基づいて10の安価なクラウドサービスがランキングされています。これにより、コストパフォーマンスの良いクラウド選択肢が示されています。"
     }
   },
   {
@@ -92,7 +12,7 @@
     "link": "https://github.com/elementalsouls/Claude-BugHunter",
     "analysis": {
       "error": "json_parse",
-      "raw": "「elementalsouls/Claude-BugHunter」は、AIのClaudeに関連するバグハンティングについての情報を提供しています。このプロジェクトは、Claudeのバグを特定し、修正することを目的としています。"
+      "raw": "「elementalsouls/Claude-BugHunter」は、ClaudeというAIモデルのバグを修正するためのプロジェクトです。AIの性能向上を目指し、バグ報告や修正を行っています。"
     }
   },
   {
@@ -100,7 +20,7 @@
     "link": "https://github.com/cursor/plugins",
     "analysis": {
       "error": "json_parse",
-      "raw": "「cursor/plugins」は、Cursorプラットフォームにおけるプラグイン機能に関するニュースです。新しいプラグインの導入やその利便性についての情報が含まれています。"
+      "raw": "「cursor/plugins」は、カスタマイズ可能なプラグイン機能に関する情報を提供するニュースです。このプラグインを利用することで、ユーザーはさらに便利で多機能な操作が可能になります。"
     }
   },
   {
@@ -108,7 +28,7 @@
     "link": "https://github.com/cathrynlavery/diagram-design",
     "analysis": {
       "error": "json_parse",
-      "raw": "「cathrynlavery/diagram-design」は、図表デザインに関するリソースやプロジェクトの共有を目的とした内容です。文書やプレゼンテーションで視覚的に情報を伝えるための図表の作成に役立つ情報が含まれています。"
+      "raw": "タイトル「cathrynlavery/diagram-design」は、図表デザインに関する情報やアイデアを提供するプロジェクトを示しています。これにより、視覚的にわかりやすいデザイン制作の手法が紹介されています。"
     }
   }
 ]
