@@ -1,82 +1,82 @@
 [
   [
-    "claude",
+    "arxiv",
+    20
+  ],
+  [
+    "announce",
+    20
+  ],
+  [
+    "type",
+    20
+  ],
+  [
+    "abstract",
+    20
+  ],
+  [
+    "language",
+    19
+  ],
+  [
+    "models",
+    18
+  ],
+  [
+    "model",
+    11
+  ],
+  [
+    "that",
+    11
+  ],
+  [
+    "from",
+    10
+  ],
+  [
+    "remains",
+    7
+  ],
+  [
+    "llms",
+    7
+  ],
+  [
+    "answer",
+    7
+  ],
+  [
+    "whether",
     6
   ],
   [
-    "cursor",
+    "multi",
     6
   ],
   [
-    "plugin",
+    "text",
+    6
+  ],
+  [
+    "with",
+    6
+  ],
+  [
+    "such",
     5
   ],
   [
-    "skill",
-    4
+    "large",
+    5
   ],
   [
-    "plugins",
-    4
+    "multimodal",
+    5
   ],
   [
-    "diagram",
-    4
-  ],
-  [
-    "alternatives",
-    3
-  ],
-  [
-    "bughunter",
-    3
-  ],
-  [
-    "self",
-    3
-  ],
-  [
-    "contained",
-    3
-  ],
-  [
-    "compared",
-    2
-  ],
-  [
-    "cheaper",
-    2
-  ],
-  [
-    "clouds",
-    2
-  ],
-  [
-    "ranked",
-    2
-  ],
-  [
-    "real",
-    2
-  ],
-  [
-    "cost",
-    2
-  ],
-  [
-    "cloud",
-    2
-  ],
-  [
-    "leaderboard",
-    2
-  ],
-  [
-    "elementalsouls",
-    2
-  ],
-  [
-    "code",
-    2
+    "generated",
+    5
   ]
 ]

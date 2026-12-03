@@ -1,34 +1,162 @@
 [
   {
-    "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
-    "link": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
+    "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+    "link": "https://arxiv.org/abs/2612.02471",
     "analysis": {
       "error": "json_parse",
-      "raw": "2026年のAWS代替サービス比較では、実際のコストに基づいて10の安価なクラウドサービスがランキングされています。これにより、コストパフォーマンスの良いクラウド選択肢が示されています。"
+      "raw": "タイトルは、「偽のLean 4レポートにおける言語モデル：初期の決定と最終的な証明」です。この内容は、誤った情報に基づく言語モデルの評価と、その結果に関する初期の意思決定や最終的な証拠を扱っています。"
     }
   },
   {
-    "title": "elementalsouls/Claude-BugHunter",
-    "link": "https://github.com/elementalsouls/Claude-BugHunter",
+    "title": "A possible path towards intelligence",
+    "link": "https://arxiv.org/abs/2612.02533",
     "analysis": {
       "error": "json_parse",
-      "raw": "「elementalsouls/Claude-BugHunter」は、ClaudeというAIモデルのバグを修正するためのプロジェクトです。AIの性能向上を目指し、バグ報告や修正を行っています。"
+      "raw": "知能への可能な道筋についての議論がなされている。この研究が新たな知能の理解や開発に寄与する可能性がある。"
     }
   },
   {
-    "title": "cursor/plugins",
-    "link": "https://github.com/cursor/plugins",
+    "title": "Language models as blind estimators of real-world health data",
+    "link": "https://arxiv.org/abs/2612.02538",
     "analysis": {
       "error": "json_parse",
-      "raw": "「cursor/plugins」は、カスタマイズ可能なプラグイン機能に関する情報を提供するニュースです。このプラグインを利用することで、ユーザーはさらに便利で多機能な操作が可能になります。"
+      "raw": "言語モデルが実世界の健康データを盲目的に推定する役割を果たすことについての研究。これにより、健康情報の分析や理解が進む可能性が示唆されています。"
     }
   },
   {
-    "title": "cathrynlavery/diagram-design",
-    "link": "https://github.com/cathrynlavery/diagram-design",
+    "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+    "link": "https://arxiv.org/abs/2612.02543",
     "analysis": {
       "error": "json_parse",
-      "raw": "タイトル「cathrynlavery/diagram-design」は、図表デザインに関する情報やアイデアを提供するプロジェクトを示しています。これにより、視覚的にわかりやすいデザイン制作の手法が紹介されています。"
+      "raw": "「回答のみの正確性が誤った構造を測定している：信頼性のあるオリンピック数学評価のための反推測検証ギャッププロトコル」というタイトルは、数学の評価において回答の正確性の仕方が不適切であることを指摘し、より信頼性の高い検証方法を提案しています。"
+    }
+  },
+  {
+    "title": "Multimodal AI Detection In Two Words",
+    "link": "https://arxiv.org/abs/2612.02621",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "タイトル「Multimodal AI Detection In Two Words」は、複数のデータ形式を用いたAI検出の重要性や特徴について簡潔に表現する内容です。具体的には、視覚や音声など異なる情報を組み合わせたAIの検出能力に焦点を当てています。"
+    }
+  },
+  {
+    "title": "Detecting Abliteration as a Projection of the Base Weights",
+    "link": "https://arxiv.org/abs/2612.02704",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「基底重みの投影としての消失検出」では、AIモデルにおける重みの変化を分析し、モデルの消失現象を特定する方法を探る研究が紹介されています。"
+    }
+  },
+  {
+    "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
+    "link": "https://arxiv.org/abs/2612.02712",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "タイトル「Multimodal Representation Learningにおける言語の第一級市民としての地位」は、言語がマルチモーダル表現学習において重要な役割を果たすことを示唆しています。つまり、異なる情報モードと同等に扱われるべきだという考え方を探求しています。"
+    }
+  },
+  {
+    "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+    "link": "https://arxiv.org/abs/2612.02720",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「自動運転のためのVLAsにおける特権的自己蒸留を通じた失敗からの学び」では、自動運転技術の向上を目指し、失敗経験を活かして学習する方法について研究が紹介されています。"
+    }
+  },
+  {
+    "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+    "link": "https://arxiv.org/abs/2612.02741",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "CogArchは、人間のインスパイアを受けた要素が自己改善型の言語モデルチームに与える影響を実証的に研究したものです。この研究では、モデルの効率や能力向上における人間の要素の役割を探ります。"
+    }
+  },
+  {
+    "title": "HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas",
+    "link": "https://arxiv.org/abs/2612.02743",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "HELIOSは、生成的な多モーダル補完技術を用いて、核融合プラズマにおける乱流の不安定性の特徴を保持する方法を提案しています。このアプローチは、プラズマ研究におけるデータ解析を改善することを目的としています。"
+    }
+  },
+  {
+    "title": "Dissociating word retrieval from semantic control in lesioned language models",
+    "link": "https://arxiv.org/abs/2612.02466",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "タイトルの要約:\n「言語モデルにおける損傷を持つ場合の語の取得と意味的制御の分離」についての研究です。この研究では、言語モデルの損傷が語の取得プロセスに与える影響と、その過程における意味的な制御の役割を探ります。"
+    }
+  },
+  {
+    "title": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
+    "link": "https://arxiv.org/abs/2612.02673",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "DualBOは、候補生成における多様性を考慮し、セマンティクスと行動を結びつけたベイジアン最適化手法を用いたプロンプト検索の技術です。これにより、より効果的なプロンプトの探索が可能になります。"
+    }
+  },
+  {
+    "title": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
+    "link": "https://arxiv.org/abs/2612.02814",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「回答前に想像せよ: マルチターン対話のための推論時計画」というタイトルは、対話システムが複数回のやり取りの中でより効果的に応答するための新しいアプローチを提案する内容です。この手法は、情報を推論しながら事前に計画を立てることで、対話の自然さと一貫性を向上させることを目指しています。"
+    }
+  },
+  {
+    "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+    "link": "https://arxiv.org/abs/2612.02821",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "タイトル「DR Tulu 2: Scaling Simulated Environments for Deep Research Agents」は、深層研究エージェントのためのシミュレーション環境の拡大に関するもので、より高度な研究を可能にする技術的進展について述べています。"
+    }
+  },
+  {
+    "title": "Coh-Metrix for German: Development, Validation, and Cross-Linguistic Evaluation of a Multilevel Text Analysis Resource",
+    "link": "https://arxiv.org/abs/2612.02824",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「Coh-Metrix for German」は、ドイツ語のマルチレベルテキスト分析リソースの開発と検証、および他言語との比較評価に関する研究です。このツールは、テキストの理解や品質を評価するために使用されます。"
+    }
+  },
+  {
+    "title": "LIM-Fuse: Automatic Lexical Hate Speech Detection through Anchor Identification and Multi-Source Fusion",
+    "link": "https://arxiv.org/abs/2612.02832",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "LIM-Fuseは、アンカー識別とマルチソース融合を通じて、自動的にレキシカルなヘイトスピーチを検出する手法を提案しています。この技術により、異なる情報源からのデータを統合して、不適切な言語を効果的に特定することが可能です。"
+    }
+  },
+  {
+    "title": "What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending",
+    "link": "https://arxiv.org/abs/2612.02865",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "タイトル「多言語混合下の普遍的拒否の方向性を再考する」に関するニュースは、異なる言語が混じる際に何が失われるかを検討し、共通の拒否の方向性についての新たな視点を提供しています。多言語環境でのコミュニケーションの複雑さに焦点を当てています。"
+    }
+  },
+  {
+    "title": "A Brief Write Induces Sustained Reasoning: Jacobian Steering of Reasoning Modes",
+    "link": "https://arxiv.org/abs/2612.02867",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "短い文章が持続的な推論を促進することを示す研究です。具体的には、ジャコビアン操縦による推論モードの調整に関する内容です。"
+    }
+  },
+  {
+    "title": "Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs",
+    "link": "https://arxiv.org/abs/2612.02922",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「Remember Me: LLM生成物語における長期キャラクターの持続性を知識グラフを使用して向上させる」では、知識グラフを活用して、AIによる物語生成におけるキャラクターの一貫性を高める方法について説明しています。これにより、物語内でのキャラクターの記憶や特性が長期間保たれることを目指しています。"
+    }
+  },
+  {
+    "title": "LLMs Probe, Experts Decide: Disagreement-Guided Taxonomy Refinement",
+    "link": "https://arxiv.org/abs/2612.02935",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「LLMsが調査し、専門家が決定：意見の相違による分類法の精緻化」というタイトルは、言語モデルがデータを分析し、専門家たちの異なる見解を基に分類方法を見直すプロセスについて述べています。"
     }
   }
 ]
