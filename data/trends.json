@@ -1,41 +1,5 @@
 [
   [
-    "arxiv",
-    10
-  ],
-  [
-    "announce",
-    10
-  ],
-  [
-    "type",
-    10
-  ],
-  [
-    "abstract",
-    10
-  ],
-  [
-    "agents",
-    9
-  ],
-  [
-    "work",
-    9
-  ],
-  [
-    "agent",
-    8
-  ],
-  [
-    "that",
-    8
-  ],
-  [
-    "tool",
-    7
-  ],
-  [
     "claude",
     6
   ],
@@ -44,39 +8,75 @@
     6
   ],
   [
-    "from",
-    5
-  ],
-  [
-    "with",
-    5
-  ],
-  [
-    "tools",
-    5
-  ],
-  [
-    "skill",
-    5
-  ],
-  [
     "plugin",
     5
   ],
   [
-    "they",
+    "skill",
     4
   ],
   [
-    "what",
+    "plugins",
     4
   ],
   [
-    "learning",
+    "diagram",
     4
+  ],
+  [
+    "bughunter",
+    3
+  ],
+  [
+    "self",
+    3
+  ],
+  [
+    "contained",
+    3
+  ],
+  [
+    "elementalsouls",
+    2
+  ],
+  [
+    "code",
+    2
+  ],
+  [
+    "bundle",
+    2
+  ],
+  [
+    "hunting",
+    2
+  ],
+  [
+    "external",
+    2
+  ],
+  [
+    "team",
+    2
+  ],
+  [
+    "work",
+    2
   ],
   [
     "skills",
-    4
+    2
+  ],
+  [
+    "slash",
+    2
+  ],
+  [
+    "commands",
+    2
+  ],
+  [
+    "disclosed",
+    2
   ]
 ]

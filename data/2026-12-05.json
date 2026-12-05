@@ -1,0 +1,26 @@
+[
+  {
+    "title": "elementalsouls/Claude-BugHunter",
+    "link": "https://github.com/elementalsouls/Claude-BugHunter",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "「elementalsouls/Claude-BugHunter」は、Claude AIのバグを特定し修正するプロジェクトに関する情報です。このプロジェクトは、AIの性能向上を目指しており、開発者コミュニティの協力が期待されています。"
+    }
+  },
+  {
+    "title": "cursor/plugins",
+    "link": "https://github.com/cursor/plugins",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "タイトル「cursor/plugins」は、Cursorというプラットフォームにおけるプラグイン機能についての情報を示していると考えられます。これにより、ユーザーはユーザー体験を向上させるための様々な拡張機能を利用できるようになります。"
+    }
+  },
+  {
+    "title": "cathrynlavery/diagram-design",
+    "link": "https://github.com/cathrynlavery/diagram-design",
+    "analysis": {
+      "error": "json_parse",
+      "raw": "cathrynlaveryによるダイアグラムデザインに関する記事で、視覚的な情報伝達のための効果的なダイアグラムの作成方法やデザインのポイントが紹介されています。"
+    }
+  }
+]
